@@ -121,3 +121,8 @@ Get an API key: see [Install](#install) above. Full API reference: https://needh
 - Terms of service: https://needhuman.ai/terms
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/mariusaure-needhuman-mcp).
+
